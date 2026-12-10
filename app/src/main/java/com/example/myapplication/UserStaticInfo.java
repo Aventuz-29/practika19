@@ -18,4 +18,14 @@ public class UserStaticInfo {
         users.add(new User("Анна", "Сплю", 21, 2));
         users.add(new User("Мария", "Учись", 22, 1));
     }
+    public final static String USERS_SIGN_IN_INFO = "UsersSignInInfo";
+    public final static String USERS_PROFILE_INFO = "UsersProfileInfo";
+    public final static String PASSWORD = "password";
+    public final static String PROFILE_ID = "profileId";
+    public final static String NAME = "name";
+    public final static String AGE = "age";
+    public final static String STATE = "state";
+    public final static String LOGIN = "login";
+
+    public static String profileId;
 }
