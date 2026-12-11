@@ -26,6 +26,7 @@ public class UserStaticInfo {
     public final static String AGE = "age";
     public final static String STATE = "state";
     public final static String LOGIN = "login";
+    public final static String MESSAGES = "Messages";
 
     public static String profileId;
 }

@@ -1,7 +1,10 @@
 package com.example.myapplication;
 
+import android.content.Intent;
 import android.media.MediaPlayer;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -21,6 +24,11 @@ public class LoadedUserDataActivity extends AppCompatActivity {
         mPlayer.setVolume(0.2f, 0.2f);
         mPlayer.setLooping(true);
         mPlayer.start();
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            Intent intent = new Intent(LoadedUserDataActivity.this, ChatActivity.class);
+            startActivity(intent);
+            finish();
+        }, 2000);
     }
 
     @Override
